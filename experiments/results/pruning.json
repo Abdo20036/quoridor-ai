@@ -1,0 +1,2610 @@
+{
+ "summary": [
+  {
+   "depth": 1,
+   "method": "minimax",
+   "positions": 30,
+   "nodes": 12.133333333333333,
+   "seconds": 0.00026694000019536663
+  },
+  {
+   "depth": 1,
+   "method": "alpha_beta",
+   "positions": 30,
+   "nodes": 12.133333333333333,
+   "seconds": 0.0002536799991503358
+  },
+  {
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "positions": 30,
+   "nodes": 12.133333333333333,
+   "seconds": 0.00037158999766688793
+  },
+  {
+   "depth": 2,
+   "method": "minimax",
+   "positions": 30,
+   "nodes": 174.33333333333334,
+   "seconds": 0.0033003033371642233
+  },
+  {
+   "depth": 2,
+   "method": "alpha_beta",
+   "positions": 30,
+   "nodes": 60.46666666666667,
+   "seconds": 0.002003973330526302
+  },
+  {
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "positions": 30,
+   "nodes": 44.53333333333333,
+   "seconds": 0.0019632166678396363
+  },
+  {
+   "depth": 3,
+   "method": "minimax",
+   "positions": 30,
+   "nodes": 2510.5,
+   "seconds": 0.05859354666026775
+  },
+  {
+   "depth": 3,
+   "method": "alpha_beta",
+   "positions": 30,
+   "nodes": 384.23333333333335,
+   "seconds": 0.012672479999794935
+  },
+  {
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "positions": 30,
+   "nodes": 218.16666666666666,
+   "seconds": 0.009157709999514433
+  },
+  {
+   "depth": 4,
+   "method": "minimax",
+   "positions": 30,
+   "nodes": 37329.833333333336,
+   "seconds": 0.9594085733328636
+  },
+  {
+   "depth": 4,
+   "method": "alpha_beta",
+   "positions": 30,
+   "nodes": 1451.6666666666667,
+   "seconds": 0.06839634333349144
+  },
+  {
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "positions": 30,
+   "nodes": 628.7,
+   "seconds": 0.04170493333561656
+  }
+ ],
+ "rows": [
+  {
+   "position": 0,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 19,
+   "seconds": 0.00046949999523349106
+  },
+  {
+   "position": 0,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 19,
+   "seconds": 0.00030690000858157873
+  },
+  {
+   "position": 0,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 19,
+   "seconds": 0.00044979999074712396
+  },
+  {
+   "position": 0,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 375,
+   "seconds": 0.0081015000178013
+  },
+  {
+   "position": 0,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 89,
+   "seconds": 0.0028597999771591276
+  },
+  {
+   "position": 0,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 54,
+   "seconds": 0.0026972000196110457
+  },
+  {
+   "position": 0,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 7278,
+   "seconds": 0.18024719998356886
+  },
+  {
+   "position": 0,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 411,
+   "seconds": 0.015467199991689995
+  },
+  {
+   "position": 0,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 410,
+   "seconds": 0.01241729999310337
+  },
+  {
+   "position": 0,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 126456,
+   "seconds": 3.0409692999965046
+  },
+  {
+   "position": 0,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 2525,
+   "seconds": 0.11882020000484772
+  },
+  {
+   "position": 0,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 1035,
+   "seconds": 0.06481270000222139
+  },
+  {
+   "position": 1,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 17,
+   "seconds": 0.0002705999941099435
+  },
+  {
+   "position": 1,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 17,
+   "seconds": 0.00027069999487139285
+  },
+  {
+   "position": 1,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 17,
+   "seconds": 0.00041420001070946455
+  },
+  {
+   "position": 1,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 321,
+   "seconds": 0.0045513999939430505
+  },
+  {
+   "position": 1,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 84,
+   "seconds": 0.002449499996146187
+  },
+  {
+   "position": 1,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 52,
+   "seconds": 0.002297700004419312
+  },
+  {
+   "position": 1,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 5761,
+   "seconds": 0.09331830000155605
+  },
+  {
+   "position": 1,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 449,
+   "seconds": 0.010642000008374453
+  },
+  {
+   "position": 1,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 342,
+   "seconds": 0.010655500023858622
+  },
+  {
+   "position": 1,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 105468,
+   "seconds": 2.637324899988016
+  },
+  {
+   "position": 1,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1784,
+   "seconds": 0.07052700000349432
+  },
+  {
+   "position": 1,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 840,
+   "seconds": 0.06766859997878782
+  },
+  {
+   "position": 2,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 18,
+   "seconds": 0.0002818999928422272
+  },
+  {
+   "position": 2,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 18,
+   "seconds": 0.0002857999934349209
+  },
+  {
+   "position": 2,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 18,
+   "seconds": 0.00043700000969693065
+  },
+  {
+   "position": 2,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 304,
+   "seconds": 0.004446900013135746
+  },
+  {
+   "position": 2,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 78,
+   "seconds": 0.0021917999838478863
+  },
+  {
+   "position": 2,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 61,
+   "seconds": 0.0021634000004269183
+  },
+  {
+   "position": 2,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 5438,
+   "seconds": 0.07918669999344274
+  },
+  {
+   "position": 2,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 701,
+   "seconds": 0.013148199999704957
+  },
+  {
+   "position": 2,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 357,
+   "seconds": 0.00995040000998415
+  },
+  {
+   "position": 2,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 88665,
+   "seconds": 1.8318234000180382
+  },
+  {
+   "position": 2,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1598,
+   "seconds": 0.08121570001821965
+  },
+  {
+   "position": 2,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 845,
+   "seconds": 0.053337100020144135
+  },
+  {
+   "position": 3,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 16,
+   "seconds": 0.00024759999359957874
+  },
+  {
+   "position": 3,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 16,
+   "seconds": 0.0002491000050213188
+  },
+  {
+   "position": 3,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 16,
+   "seconds": 0.0003795000084210187
+  },
+  {
+   "position": 3,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 312,
+   "seconds": 0.004517199995461851
+  },
+  {
+   "position": 3,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 65,
+   "seconds": 0.0022342000156641006
+  },
+  {
+   "position": 3,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 47,
+   "seconds": 0.0023317000013776124
+  },
+  {
+   "position": 3,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 5126,
+   "seconds": 0.07646349997958168
+  },
+  {
+   "position": 3,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 398,
+   "seconds": 0.014399200008483604
+  },
+  {
+   "position": 3,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 299,
+   "seconds": 0.019583199988119304
+  },
+  {
+   "position": 3,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 94345,
+   "seconds": 2.064301400008844
+  },
+  {
+   "position": 3,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 2320,
+   "seconds": 0.07912879998912103
+  },
+  {
+   "position": 3,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 755,
+   "seconds": 0.04269430000567809
+  },
+  {
+   "position": 4,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 16,
+   "seconds": 0.0002791999722830951
+  },
+  {
+   "position": 4,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 16,
+   "seconds": 0.00028279999969527125
+  },
+  {
+   "position": 4,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 16,
+   "seconds": 0.0004082999948877841
+  },
+  {
+   "position": 4,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 293,
+   "seconds": 0.004489500017371029
+  },
+  {
+   "position": 4,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 85,
+   "seconds": 0.0025825999910011888
+  },
+  {
+   "position": 4,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 49,
+   "seconds": 0.0023751000117044896
+  },
+  {
+   "position": 4,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 4579,
+   "seconds": 0.08942589999060147
+  },
+  {
+   "position": 4,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 388,
+   "seconds": 0.012167999986559153
+  },
+  {
+   "position": 4,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 291,
+   "seconds": 0.010276999993948266
+  },
+  {
+   "position": 4,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 72954,
+   "seconds": 2.311006100004306
+  },
+  {
+   "position": 4,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1167,
+   "seconds": 0.06771559998742305
+  },
+  {
+   "position": 4,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 822,
+   "seconds": 0.046699600003194064
+  },
+  {
+   "position": 5,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 14,
+   "seconds": 0.0002246999938506633
+  },
+  {
+   "position": 5,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 14,
+   "seconds": 0.00022170000011101365
+  },
+  {
+   "position": 5,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 14,
+   "seconds": 0.00032890000147745013
+  },
+  {
+   "position": 5,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 212,
+   "seconds": 0.002784100011922419
+  },
+  {
+   "position": 5,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 52,
+   "seconds": 0.0014051999896764755
+  },
+  {
+   "position": 5,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 52,
+   "seconds": 0.001524099992820993
+  },
+  {
+   "position": 5,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 2995,
+   "seconds": 0.059459000010974705
+  },
+  {
+   "position": 5,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 554,
+   "seconds": 0.017812200007028878
+  },
+  {
+   "position": 5,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 304,
+   "seconds": 0.007426800002576783
+  },
+  {
+   "position": 5,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 41801,
+   "seconds": 0.8384006000123918
+  },
+  {
+   "position": 5,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 2584,
+   "seconds": 0.07962040000711568
+  },
+  {
+   "position": 5,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 796,
+   "seconds": 0.06449449999490753
+  },
+  {
+   "position": 6,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 14,
+   "seconds": 0.00021590001415461302
+  },
+  {
+   "position": 6,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 14,
+   "seconds": 0.0002148000057786703
+  },
+  {
+   "position": 6,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 14,
+   "seconds": 0.0003181000065524131
+  },
+  {
+   "position": 6,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 222,
+   "seconds": 0.003079799993429333
+  },
+  {
+   "position": 6,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 120,
+   "seconds": 0.002417499985313043
+  },
+  {
+   "position": 6,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 120,
+   "seconds": 0.002439600008074194
+  },
+  {
+   "position": 6,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 3331,
+   "seconds": 0.06853599997702986
+  },
+  {
+   "position": 6,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 945,
+   "seconds": 0.018933200015453622
+  },
+  {
+   "position": 6,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 292,
+   "seconds": 0.009200099972076714
+  },
+  {
+   "position": 6,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 49423,
+   "seconds": 1.0890077000076417
+  },
+  {
+   "position": 6,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 3247,
+   "seconds": 0.07844549999572337
+  },
+  {
+   "position": 6,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 1010,
+   "seconds": 0.05015210001147352
+  },
+  {
+   "position": 7,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 19,
+   "seconds": 0.0003257000062149018
+  },
+  {
+   "position": 7,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 19,
+   "seconds": 0.00031749997287988663
+  },
+  {
+   "position": 7,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 19,
+   "seconds": 0.0004734000249300152
+  },
+  {
+   "position": 7,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 293,
+   "seconds": 0.004532700026175007
+  },
+  {
+   "position": 7,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 89,
+   "seconds": 0.002608400012832135
+  },
+  {
+   "position": 7,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 51,
+   "seconds": 0.002472499996656552
+  },
+  {
+   "position": 7,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 4560,
+   "seconds": 0.07342199998674914
+  },
+  {
+   "position": 7,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 513,
+   "seconds": 0.012583100004121661
+  },
+  {
+   "position": 7,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 382,
+   "seconds": 0.010721400001784787
+  },
+  {
+   "position": 7,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 69800,
+   "seconds": 1.5207124000007752
+  },
+  {
+   "position": 7,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 2126,
+   "seconds": 0.18186929999501444
+  },
+  {
+   "position": 7,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 842,
+   "seconds": 0.05694049998419359
+  },
+  {
+   "position": 8,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 14,
+   "seconds": 0.00024210000992752612
+  },
+  {
+   "position": 8,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 14,
+   "seconds": 0.00023449998116120696
+  },
+  {
+   "position": 8,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 14,
+   "seconds": 0.0003454000107012689
+  },
+  {
+   "position": 8,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 206,
+   "seconds": 0.0032322000188287348
+  },
+  {
+   "position": 8,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 106,
+   "seconds": 0.002282600005855784
+  },
+  {
+   "position": 8,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 101,
+   "seconds": 0.002323599997907877
+  },
+  {
+   "position": 8,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 2891,
+   "seconds": 0.07040999998571351
+  },
+  {
+   "position": 8,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 931,
+   "seconds": 0.03913540000212379
+  },
+  {
+   "position": 8,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 259,
+   "seconds": 0.018968400021549314
+  },
+  {
+   "position": 8,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 40014,
+   "seconds": 1.097261899994919
+  },
+  {
+   "position": 8,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 2012,
+   "seconds": 0.11263630000757985
+  },
+  {
+   "position": 8,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 794,
+   "seconds": 0.08152750000590459
+  },
+  {
+   "position": 9,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 6,
+   "seconds": 9.359998512081802e-05
+  },
+  {
+   "position": 9,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 6,
+   "seconds": 9.200000204145908e-05
+  },
+  {
+   "position": 9,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 6,
+   "seconds": 0.00014220000593923032
+  },
+  {
+   "position": 9,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 76,
+   "seconds": 0.0010297999833710492
+  },
+  {
+   "position": 9,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 36,
+   "seconds": 0.0006498000002466142
+  },
+  {
+   "position": 9,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 32,
+   "seconds": 0.00066230000811629
+  },
+  {
+   "position": 9,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 490,
+   "seconds": 0.006132499984232709
+  },
+  {
+   "position": 9,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 100,
+   "seconds": 0.0018134000129066408
+  },
+  {
+   "position": 9,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 69,
+   "seconds": 0.0020871000015176833
+  },
+  {
+   "position": 9,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 5472,
+   "seconds": 0.08044130000052974
+  },
+  {
+   "position": 9,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 657,
+   "seconds": 0.010887900018133223
+  },
+  {
+   "position": 9,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 268,
+   "seconds": 0.006211800005985424
+  },
+  {
+   "position": 10,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 5,
+   "seconds": 0.00015010000788606703
+  },
+  {
+   "position": 10,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 5,
+   "seconds": 0.00015279999934136868
+  },
+  {
+   "position": 10,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 5,
+   "seconds": 0.00023399997735396028
+  },
+  {
+   "position": 10,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 54,
+   "seconds": 0.0013703000149689615
+  },
+  {
+   "position": 10,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 29,
+   "seconds": 0.0009079999872483313
+  },
+  {
+   "position": 10,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 21,
+   "seconds": 0.0008433999901171774
+  },
+  {
+   "position": 10,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 328,
+   "seconds": 0.009613300004275516
+  },
+  {
+   "position": 10,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 90,
+   "seconds": 0.0031922999769449234
+  },
+  {
+   "position": 10,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 37,
+   "seconds": 0.0027566000062506646
+  },
+  {
+   "position": 10,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 3036,
+   "seconds": 0.09262219999800436
+  },
+  {
+   "position": 10,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 388,
+   "seconds": 0.013800399989122525
+  },
+  {
+   "position": 10,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 114,
+   "seconds": 0.006964600004721433
+  },
+  {
+   "position": 11,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 7,
+   "seconds": 0.00013880000915378332
+  },
+  {
+   "position": 11,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 7,
+   "seconds": 0.00011409999569877982
+  },
+  {
+   "position": 11,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 7,
+   "seconds": 0.00016949998098425567
+  },
+  {
+   "position": 11,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 54,
+   "seconds": 0.0007231000054161996
+  },
+  {
+   "position": 11,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 37,
+   "seconds": 0.0005832999886479229
+  },
+  {
+   "position": 11,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 25,
+   "seconds": 0.000538699998287484
+  },
+  {
+   "position": 11,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 388,
+   "seconds": 0.006176999973831698
+  },
+  {
+   "position": 11,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 164,
+   "seconds": 0.0024969000078272074
+  },
+  {
+   "position": 11,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 62,
+   "seconds": 0.0015232999867293984
+  },
+  {
+   "position": 11,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 2752,
+   "seconds": 0.04288199997972697
+  },
+  {
+   "position": 11,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 614,
+   "seconds": 0.013562300009652972
+  },
+  {
+   "position": 11,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 214,
+   "seconds": 0.005403200018918142
+  },
+  {
+   "position": 12,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 12,
+   "seconds": 0.00023770000552758574
+  },
+  {
+   "position": 12,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 12,
+   "seconds": 0.0002179000002797693
+  },
+  {
+   "position": 12,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 12,
+   "seconds": 0.00031030000536702573
+  },
+  {
+   "position": 12,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 138,
+   "seconds": 0.0023618999985046685
+  },
+  {
+   "position": 12,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 35,
+   "seconds": 0.0024357999791391194
+  },
+  {
+   "position": 12,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 35,
+   "seconds": 0.0027791000029537827
+  },
+  {
+   "position": 12,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 1761,
+   "seconds": 0.07006660001934506
+  },
+  {
+   "position": 12,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 433,
+   "seconds": 0.0196404000162147
+  },
+  {
+   "position": 12,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 199,
+   "seconds": 0.012653400015551597
+  },
+  {
+   "position": 12,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 22634,
+   "seconds": 0.5879309000156354
+  },
+  {
+   "position": 12,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1041,
+   "seconds": 0.03543570000329055
+  },
+  {
+   "position": 12,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 458,
+   "seconds": 0.025476700015133247
+  },
+  {
+   "position": 13,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 6,
+   "seconds": 9.919999865815043e-05
+  },
+  {
+   "position": 13,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 6,
+   "seconds": 9.720001253299415e-05
+  },
+  {
+   "position": 13,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 6,
+   "seconds": 0.00014299998292699456
+  },
+  {
+   "position": 13,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 45,
+   "seconds": 0.0006147000240162015
+  },
+  {
+   "position": 13,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 23,
+   "seconds": 0.0004199000250082463
+  },
+  {
+   "position": 13,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 23,
+   "seconds": 0.0004619999963324517
+  },
+  {
+   "position": 13,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 310,
+   "seconds": 0.005242299987003207
+  },
+  {
+   "position": 13,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 74,
+   "seconds": 0.0011897000076714903
+  },
+  {
+   "position": 13,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 73,
+   "seconds": 0.0017494999920018017
+  },
+  {
+   "position": 13,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 2194,
+   "seconds": 0.034867499984102324
+  },
+  {
+   "position": 13,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 332,
+   "seconds": 0.006144999992102385
+  },
+  {
+   "position": 13,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 146,
+   "seconds": 0.004483800003072247
+  },
+  {
+   "position": 14,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 4,
+   "seconds": 6.459999713115394e-05
+  },
+  {
+   "position": 14,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 4,
+   "seconds": 5.959998816251755e-05
+  },
+  {
+   "position": 14,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 4,
+   "seconds": 9.029998909682035e-05
+  },
+  {
+   "position": 14,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 32,
+   "seconds": 0.0003915000124834478
+  },
+  {
+   "position": 14,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 14,
+   "seconds": 0.00022420001914724708
+  },
+  {
+   "position": 14,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 12,
+   "seconds": 0.00023529998725280166
+  },
+  {
+   "position": 14,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 136,
+   "seconds": 0.0015583999920636415
+  },
+  {
+   "position": 14,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 20,
+   "seconds": 0.0003381999849807471
+  },
+  {
+   "position": 14,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 16,
+   "seconds": 0.0005711000121664256
+  },
+  {
+   "position": 14,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 919,
+   "seconds": 0.012022800015984103
+  },
+  {
+   "position": 14,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 79,
+   "seconds": 0.0011266999936196953
+  },
+  {
+   "position": 14,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 24,
+   "seconds": 0.0007940999930724502
+  },
+  {
+   "position": 15,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 6,
+   "seconds": 0.000125700025819242
+  },
+  {
+   "position": 15,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 6,
+   "seconds": 0.00012400001287460327
+  },
+  {
+   "position": 15,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 6,
+   "seconds": 0.0001677999971434474
+  },
+  {
+   "position": 15,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 90,
+   "seconds": 0.0015519000007770956
+  },
+  {
+   "position": 15,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 38,
+   "seconds": 0.0011092000058852136
+  },
+  {
+   "position": 15,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 25,
+   "seconds": 0.001045600016368553
+  },
+  {
+   "position": 15,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 709,
+   "seconds": 0.018385800009127706
+  },
+  {
+   "position": 15,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 166,
+   "seconds": 0.006623699999181554
+  },
+  {
+   "position": 15,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 88,
+   "seconds": 0.006906099995831028
+  },
+  {
+   "position": 15,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 11012,
+   "seconds": 0.4565563999931328
+  },
+  {
+   "position": 15,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1144,
+   "seconds": 0.02937889998429455
+  },
+  {
+   "position": 15,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 359,
+   "seconds": 0.015405600017402321
+  },
+  {
+   "position": 16,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 16,
+   "seconds": 0.0005916999944020063
+  },
+  {
+   "position": 16,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 16,
+   "seconds": 0.0005742000066675246
+  },
+  {
+   "position": 16,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 16,
+   "seconds": 0.0008448000007774681
+  },
+  {
+   "position": 16,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 310,
+   "seconds": 0.010582599992631003
+  },
+  {
+   "position": 16,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 109,
+   "seconds": 0.006093999982113019
+  },
+  {
+   "position": 16,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 51,
+   "seconds": 0.005214400007389486
+  },
+  {
+   "position": 16,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 5733,
+   "seconds": 0.20929259998956695
+  },
+  {
+   "position": 16,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 493,
+   "seconds": 0.029357099992921576
+  },
+  {
+   "position": 16,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 344,
+   "seconds": 0.013233399979071692
+  },
+  {
+   "position": 16,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 100242,
+   "seconds": 2.6199985000130255
+  },
+  {
+   "position": 16,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1466,
+   "seconds": 0.1266468999965582
+  },
+  {
+   "position": 16,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 1523,
+   "seconds": 0.10037550001288764
+  },
+  {
+   "position": 17,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 6,
+   "seconds": 0.00010880001354962587
+  },
+  {
+   "position": 17,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 6,
+   "seconds": 0.00010130001464858651
+  },
+  {
+   "position": 17,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 6,
+   "seconds": 0.00015089998487383127
+  },
+  {
+   "position": 17,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 119,
+   "seconds": 0.001811399997677654
+  },
+  {
+   "position": 17,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 34,
+   "seconds": 0.0010131000017281622
+  },
+  {
+   "position": 17,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 34,
+   "seconds": 0.0010995999909937382
+  },
+  {
+   "position": 17,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 830,
+   "seconds": 0.011664799996651709
+  },
+  {
+   "position": 17,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 241,
+   "seconds": 0.00439750001532957
+  },
+  {
+   "position": 17,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 122,
+   "seconds": 0.0035161000268999487
+  },
+  {
+   "position": 17,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 14305,
+   "seconds": 0.3195195000153035
+  },
+  {
+   "position": 17,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1399,
+   "seconds": 0.031146699999226257
+  },
+  {
+   "position": 17,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 449,
+   "seconds": 0.01435830001719296
+  },
+  {
+   "position": 18,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 8,
+   "seconds": 0.00014019999071024358
+  },
+  {
+   "position": 18,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 8,
+   "seconds": 0.0001379000023007393
+  },
+  {
+   "position": 18,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 8,
+   "seconds": 0.00019949997658841312
+  },
+  {
+   "position": 18,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 82,
+   "seconds": 0.0012391000054776669
+  },
+  {
+   "position": 18,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 39,
+   "seconds": 0.0008211000240407884
+  },
+  {
+   "position": 18,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 25,
+   "seconds": 0.0007676999957766384
+  },
+  {
+   "position": 18,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 700,
+   "seconds": 0.015563699998892844
+  },
+  {
+   "position": 18,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 142,
+   "seconds": 0.002837000007275492
+  },
+  {
+   "position": 18,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 96,
+   "seconds": 0.002730200008954853
+  },
+  {
+   "position": 18,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 5626,
+   "seconds": 0.1748088999884203
+  },
+  {
+   "position": 18,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 503,
+   "seconds": 0.02420630000415258
+  },
+  {
+   "position": 18,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 292,
+   "seconds": 0.02017040000646375
+  },
+  {
+   "position": 19,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 5,
+   "seconds": 0.00015850001364015043
+  },
+  {
+   "position": 19,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 5,
+   "seconds": 0.00015079998411238194
+  },
+  {
+   "position": 19,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 5,
+   "seconds": 0.0002350000140722841
+  },
+  {
+   "position": 19,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 85,
+   "seconds": 0.0027393999916967005
+  },
+  {
+   "position": 19,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 32,
+   "seconds": 0.0016782000020612031
+  },
+  {
+   "position": 19,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 46,
+   "seconds": 0.0020252999966032803
+  },
+  {
+   "position": 19,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 488,
+   "seconds": 0.01289439998799935
+  },
+  {
+   "position": 19,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 138,
+   "seconds": 0.00540940000792034
+  },
+  {
+   "position": 19,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 94,
+   "seconds": 0.00568189998739399
+  },
+  {
+   "position": 19,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 7180,
+   "seconds": 0.260272299987264
+  },
+  {
+   "position": 19,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 970,
+   "seconds": 0.03888879998703487
+  },
+  {
+   "position": 19,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 690,
+   "seconds": 0.03412150000804104
+  },
+  {
+   "position": 20,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 20,
+   "seconds": 0.000455000001238659
+  },
+  {
+   "position": 20,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 20,
+   "seconds": 0.0003656000189948827
+  },
+  {
+   "position": 20,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 20,
+   "seconds": 0.0005080999981146306
+  },
+  {
+   "position": 20,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 251,
+   "seconds": 0.005341799987945706
+  },
+  {
+   "position": 20,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 99,
+   "seconds": 0.003935899992939085
+  },
+  {
+   "position": 20,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 81,
+   "seconds": 0.003943699994124472
+  },
+  {
+   "position": 20,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 4506,
+   "seconds": 0.13180989999091253
+  },
+  {
+   "position": 20,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 964,
+   "seconds": 0.04377980000572279
+  },
+  {
+   "position": 20,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 439,
+   "seconds": 0.03104240001994185
+  },
+  {
+   "position": 20,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 50057,
+   "seconds": 2.425786000007065
+  },
+  {
+   "position": 20,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 3862,
+   "seconds": 0.3993649999902118
+  },
+  {
+   "position": 20,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 1221,
+   "seconds": 0.19216859998414293
+  },
+  {
+   "position": 21,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 12,
+   "seconds": 0.0003826000029221177
+  },
+  {
+   "position": 21,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 12,
+   "seconds": 0.00037689998862333596
+  },
+  {
+   "position": 21,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 12,
+   "seconds": 0.0006580000044777989
+  },
+  {
+   "position": 21,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 141,
+   "seconds": 0.004210899991448969
+  },
+  {
+   "position": 21,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 35,
+   "seconds": 0.002206499979365617
+  },
+  {
+   "position": 21,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 35,
+   "seconds": 0.002417900017462671
+  },
+  {
+   "position": 21,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 1649,
+   "seconds": 0.064678399998229
+  },
+  {
+   "position": 21,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 248,
+   "seconds": 0.010849899990716949
+  },
+  {
+   "position": 21,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 175,
+   "seconds": 0.009621999983210117
+  },
+  {
+   "position": 21,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 19263,
+   "seconds": 0.5345162999874447
+  },
+  {
+   "position": 21,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1107,
+   "seconds": 0.02952559999539517
+  },
+  {
+   "position": 21,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 427,
+   "seconds": 0.019523999973898754
+  },
+  {
+   "position": 22,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 13,
+   "seconds": 0.0006198000046424568
+  },
+  {
+   "position": 22,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 13,
+   "seconds": 0.0006226999976206571
+  },
+  {
+   "position": 22,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 13,
+   "seconds": 0.0008835999760776758
+  },
+  {
+   "position": 22,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 130,
+   "seconds": 0.006332799996016547
+  },
+  {
+   "position": 22,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 60,
+   "seconds": 0.004774000000907108
+  },
+  {
+   "position": 22,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 34,
+   "seconds": 0.004546000011032447
+  },
+  {
+   "position": 22,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 1499,
+   "seconds": 0.08463659998960793
+  },
+  {
+   "position": 22,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 269,
+   "seconds": 0.016453799995360896
+  },
+  {
+   "position": 22,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 197,
+   "seconds": 0.016014199994970113
+  },
+  {
+   "position": 22,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 13711,
+   "seconds": 0.4415711000037845
+  },
+  {
+   "position": 22,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1394,
+   "seconds": 0.07768899999791756
+  },
+  {
+   "position": 22,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 439,
+   "seconds": 0.035196299984818324
+  },
+  {
+   "position": 23,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 6,
+   "seconds": 0.00020390001009218395
+  },
+  {
+   "position": 23,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 6,
+   "seconds": 0.0002381000085733831
+  },
+  {
+   "position": 23,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 6,
+   "seconds": 0.00023629999486729503
+  },
+  {
+   "position": 23,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 69,
+   "seconds": 0.0016900000046007335
+  },
+  {
+   "position": 23,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 29,
+   "seconds": 0.001283499994315207
+  },
+  {
+   "position": 23,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 19,
+   "seconds": 0.0012474999821279198
+  },
+  {
+   "position": 23,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 564,
+   "seconds": 0.025691899994853884
+  },
+  {
+   "position": 23,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 174,
+   "seconds": 0.007841099984943867
+  },
+  {
+   "position": 23,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 74,
+   "seconds": 0.004134500020882115
+  },
+  {
+   "position": 23,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 6051,
+   "seconds": 0.26707879998139106
+  },
+  {
+   "position": 23,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 491,
+   "seconds": 0.04201830000965856
+  },
+  {
+   "position": 23,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 192,
+   "seconds": 0.029800000018440187
+  },
+  {
+   "position": 24,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 13,
+   "seconds": 0.00032130000181496143
+  },
+  {
+   "position": 24,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 13,
+   "seconds": 0.00028479998582042754
+  },
+  {
+   "position": 24,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 13,
+   "seconds": 0.00038320000749081373
+  },
+  {
+   "position": 24,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 221,
+   "seconds": 0.004570000019157305
+  },
+  {
+   "position": 24,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 90,
+   "seconds": 0.002776400011498481
+  },
+  {
+   "position": 24,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 41,
+   "seconds": 0.0023788000107742846
+  },
+  {
+   "position": 24,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 2674,
+   "seconds": 0.09848779998719692
+  },
+  {
+   "position": 24,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 527,
+   "seconds": 0.016052899998612702
+  },
+  {
+   "position": 24,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 214,
+   "seconds": 0.01058019997435622
+  },
+  {
+   "position": 24,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 36547,
+   "seconds": 0.9284581999818329
+  },
+  {
+   "position": 24,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1688,
+   "seconds": 0.07308570001623593
+  },
+  {
+   "position": 24,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 584,
+   "seconds": 0.04250830001547001
+  },
+  {
+   "position": 25,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 2,
+   "seconds": 3.71999922208488e-05
+  },
+  {
+   "position": 25,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 2,
+   "seconds": 3.37999954354018e-05
+  },
+  {
+   "position": 25,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 2,
+   "seconds": 5.0700007705017924e-05
+  },
+  {
+   "position": 25,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 25,
+   "seconds": 0.000527600001078099
+  },
+  {
+   "position": 25,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 25,
+   "seconds": 0.0005134999810252339
+  },
+  {
+   "position": 25,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 14,
+   "seconds": 0.0004245000018272549
+  },
+  {
+   "position": 25,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 79,
+   "seconds": 0.0009521999745629728
+  },
+  {
+   "position": 25,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 58,
+   "seconds": 0.0007566999993287027
+  },
+  {
+   "position": 25,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 32,
+   "seconds": 0.0007820000173524022
+  },
+  {
+   "position": 25,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 705,
+   "seconds": 0.017337099998258054
+  },
+  {
+   "position": 25,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 217,
+   "seconds": 0.005395699990913272
+  },
+  {
+   "position": 25,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 147,
+   "seconds": 0.004116800002520904
+  },
+  {
+   "position": 26,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 18,
+   "seconds": 0.0003558000025805086
+  },
+  {
+   "position": 26,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 18,
+   "seconds": 0.0003541000187397003
+  },
+  {
+   "position": 26,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 18,
+   "seconds": 0.0004940999788232148
+  },
+  {
+   "position": 26,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 158,
+   "seconds": 0.002804499992635101
+  },
+  {
+   "position": 26,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 92,
+   "seconds": 0.002181799995014444
+  },
+  {
+   "position": 26,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 59,
+   "seconds": 0.0020332999993115664
+  },
+  {
+   "position": 26,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 683,
+   "seconds": 0.010448500019265339
+  },
+  {
+   "position": 26,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 326,
+   "seconds": 0.006785999983549118
+  },
+  {
+   "position": 26,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 108,
+   "seconds": 0.004986399988410994
+  },
+  {
+   "position": 26,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 6554,
+   "seconds": 0.2514314000145532
+  },
+  {
+   "position": 26,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 1273,
+   "seconds": 0.06032750001759268
+  },
+  {
+   "position": 26,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 352,
+   "seconds": 0.03434380001272075
+  },
+  {
+   "position": 27,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 13,
+   "seconds": 0.00021959998412057757
+  },
+  {
+   "position": 27,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 13,
+   "seconds": 0.00020260000019334257
+  },
+  {
+   "position": 27,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 13,
+   "seconds": 0.00030529999639838934
+  },
+  {
+   "position": 27,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 275,
+   "seconds": 0.004026400012662634
+  },
+  {
+   "position": 27,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 69,
+   "seconds": 0.0020902999967802316
+  },
+  {
+   "position": 27,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 46,
+   "seconds": 0.0019985999970231205
+  },
+  {
+   "position": 27,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 3293,
+   "seconds": 0.053468900005100295
+  },
+  {
+   "position": 27,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 420,
+   "seconds": 0.010770399996545166
+  },
+  {
+   "position": 27,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 296,
+   "seconds": 0.010507199971470982
+  },
+  {
+   "position": 27,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 59211,
+   "seconds": 1.487711900001159
+  },
+  {
+   "position": 27,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 2674,
+   "seconds": 0.07328419998520985
+  },
+  {
+   "position": 27,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 1350,
+   "seconds": 0.048969299998134375
+  },
+  {
+   "position": 28,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 15,
+   "seconds": 0.0005773000011686236
+  },
+  {
+   "position": 28,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 15,
+   "seconds": 0.0005666999786626548
+  },
+  {
+   "position": 28,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 15,
+   "seconds": 0.0008380000072065741
+  },
+  {
+   "position": 28,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 58,
+   "seconds": 0.0012736999779008329
+  },
+  {
+   "position": 28,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 43,
+   "seconds": 0.0010291000071447343
+  },
+  {
+   "position": 28,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 33,
+   "seconds": 0.001055500004440546
+  },
+  {
+   "position": 28,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 639,
+   "seconds": 0.030540999985532835
+  },
+  {
+   "position": 28,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 495,
+   "seconds": 0.018304400000488386
+  },
+  {
+   "position": 28,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 245,
+   "seconds": 0.01041409999015741
+  },
+  {
+   "position": 28,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 2184,
+   "seconds": 0.047976500005461276
+  },
+  {
+   "position": 28,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 870,
+   "seconds": 0.01225590001558885
+  },
+  {
+   "position": 28,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 463,
+   "seconds": 0.00861699998495169
+  },
+  {
+   "position": 29,
+   "depth": 1,
+   "method": "minimax",
+   "nodes": 24,
+   "seconds": 0.00036959999124519527
+  },
+  {
+   "position": 29,
+   "depth": 1,
+   "method": "alpha_beta",
+   "nodes": 24,
+   "seconds": 0.0003595000016503036
+  },
+  {
+   "position": 29,
+   "depth": 1,
+   "method": "alpha_beta_ordered",
+   "nodes": 24,
+   "seconds": 0.0005484999855980277
+  },
+  {
+   "position": 29,
+   "depth": 2,
+   "method": "minimax",
+   "nodes": 279,
+   "seconds": 0.00408040001639165
+  },
+  {
+   "position": 29,
+   "depth": 2,
+   "method": "alpha_beta",
+   "nodes": 78,
+   "seconds": 0.002359999984037131
+  },
+  {
+   "position": 29,
+   "depth": 2,
+   "method": "alpha_beta_ordered",
+   "nodes": 58,
+   "seconds": 0.0025523999938741326
+  },
+  {
+   "position": 29,
+   "depth": 3,
+   "method": "minimax",
+   "nodes": 5897,
+   "seconds": 0.10003120001056232
+  },
+  {
+   "position": 29,
+   "depth": 3,
+   "method": "alpha_beta",
+   "nodes": 695,
+   "seconds": 0.01699529998586513
+  },
+  {
+   "position": 29,
+   "depth": 3,
+   "method": "alpha_beta_ordered",
+   "nodes": 629,
+   "seconds": 0.014039500005310401
+  },
+  {
+   "position": 29,
+   "depth": 4,
+   "method": "minimax",
+   "nodes": 61314,
+   "seconds": 1.267659899982391
+  },
+  {
+   "position": 29,
+   "depth": 4,
+   "method": "alpha_beta",
+   "nodes": 2018,
+   "seconds": 0.07773900000029244
+  },
+  {
+   "position": 29,
+   "depth": 4,
+   "method": "alpha_beta_ordered",
+   "nodes": 1410,
+   "seconds": 0.0738114999840036
+  }
+ ]
+}
